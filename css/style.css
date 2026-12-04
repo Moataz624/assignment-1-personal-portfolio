@@ -1,0 +1,146 @@
+.container{
+    width: 80%;
+    height: 100%;
+    margin: 0 auto;
+    background-color: #dcdddf;
+}
+
+.header{
+    width: 70%;
+    height: 25%;
+    background-color: #9b5c5c;
+    text-align: center;
+    margin: 0 auto;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+button{
+    background-color: #7a5e5e;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+button a{
+    text-decoration: none;
+    color: white;
+}
+
+.about{
+    width: 70%;
+    height: 25%;
+    background-color: #fdfdfd;
+    margin: 0 auto;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+
+}
+
+h2,h3{
+    color: #7a5e5e;
+}
+
+.about img{
+    margin-right: 20px;
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+}
+
+span{
+    color: #b23939;
+    font-size: bold;
+}
+
+.about table{
+    width: 100%;
+    border: 1px solid #f4f1f1;
+    padding: 10px;
+}
+
+.skills{
+    width: 70%;
+    height: 25%;
+    background-color: #fdfdfd;
+    margin: 0 auto;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+
+}
+
+.skills table{
+    width: 100%;
+    padding: 10px;
+    border-spacing: 10px;
+
+}
+
+
+
+.skills td {
+
+    width: 25%;
+    background-color: #b7b1b1;
+    color:#7a5e5e;
+    padding: 10px;
+    border-radius: 20px;
+    
+}
+
+.experience{
+    width: 70%;
+    height: 25%;
+    background-color: #fdfdfd;
+    margin: 0 auto;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+
+}
+
+.experience .card{
+    width: 80%;
+    background-color: #b7b1b1;
+    color:#7a5e5e;
+    padding: 10px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    border-left: 5px solid #7a5e5e;
+}
+
+.experience img{
+    margin-right: 20px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+h5{
+    color: #020202;
+    font-size: 20px;
+}
+
+.contact{
+     width: 70%;
+    height: 25%;
+    background-color: #9b5c5c;
+    margin: 0 auto;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.footer{
+    width: 70%;
+    height: 25%;
+    background-color: #7a5e5e;
+    text-align: center;
+    margin: 0 auto;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
